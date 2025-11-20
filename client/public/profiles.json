@@ -1,0 +1,5098 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Silva",
+    "foto": "./images/foto1.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Focado em soluções escaláveis",
+    "localizacao": "Brasília/DF",
+    "area": "Web",
+    "habilidadesTecnicas": [
+      "Angular",
+      "Redis",
+      "PostgreSQL",
+      "Vue.js",
+      "React"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Proatividade",
+      "Resolução de problemas",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "NexusIT",
+        "cargo": "Designer de Produto",
+        "inicio": "2021-05-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "Designer UX/UI",
+        "inicio": "2022-05-01",
+        "fim": "2023-12-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design Digital",
+        "instituicao": "Insper",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 29",
+        "link": "https://github.com/user/projeto57",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 40",
+        "link": "https://github.com/user/projeto55",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "IA Ética",
+      "Big Data",
+      "Saúde Digital",
+      "IoT"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Bruno Costa",
+    "foto": "./images/foto2.jpg",
+    "cargo": "Consultor de TI",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "São Paulo/SP",
+    "area": "Segurança da Informação",
+    "habilidadesTecnicas": [
+      "C#",
+      "JavaScript",
+      "Angular",
+      "PyTorch",
+      "TensorFlow",
+      "Rust"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Liderança",
+      "Resiliência",
+      "Gestão de tempo",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Desenvolvedor Mobile",
+        "inicio": "2020-02-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Dados",
+        "instituicao": "UFMG",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 61",
+        "link": "https://github.com/user/projeto49",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified",
+      "Microsoft Azure Administrator",
+      "Certified Scrum Master",
+      "HubSpot Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "Educação",
+      "Blockchain",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Carlos Oliveira",
+    "foto": "./images/foto3.jpg",
+    "cargo": "Analista de Segurança",
+    "resumo": "Expert em análise de dados",
+    "localizacao": "São Paulo/SP",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "React",
+      "PostgreSQL",
+      "SQL",
+      "Elasticsearch",
+      "Go",
+      "TensorFlow",
+      "Angular",
+      "GraphQL"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Criatividade",
+      "Gestão de tempo",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "NexusIT",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2020-09-01",
+        "fim": "2023-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "AILabs",
+        "cargo": "Consultor de TI",
+        "inicio": "2020-09-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "MobileTech",
+        "cargo": "Especialista em Cloud Computing",
+        "inicio": "2022-03-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "UNICAMP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 3",
+        "link": "https://github.com/user/projeto63",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 84",
+        "link": "https://github.com/user/projeto51",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "Educação",
+      "Realidade Virtual",
+      "Automação"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Diana Santos",
+    "foto": "./images/foto4.jpg",
+    "cargo": "Especialista em IA",
+    "resumo": "Solucionador de problemas complexos",
+    "localizacao": "Florianópolis/SC",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "Kubernetes",
+      "Azure",
+      "Rust",
+      "Node.js"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Colaboração",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Gerente de Projetos",
+        "inicio": "2020-02-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Segurança da Informação",
+        "instituicao": "UFSC",
+        "ano": 2022
+      },
+      {
+        "curso": "Pós-graduação em DevOps",
+        "instituicao": "UFSC",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 13",
+        "link": "https://github.com/user/projeto15",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 42",
+        "link": "https://github.com/user/projeto60",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 84",
+        "link": "https://github.com/user/projeto47",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator",
+      "Docker Certified",
+      "CompTIA Security+"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "Cibersegurança",
+      "IA Ética"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Eduardo Lima",
+    "foto": "./images/foto5.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Criativo e orientado a resultados",
+    "localizacao": "Goiânia/GO",
+    "area": "Segurança da Informação",
+    "habilidadesTecnicas": [
+      "SQL",
+      "C#",
+      "Docker",
+      "Git",
+      "TypeScript",
+      "Figma",
+      "TensorFlow",
+      "Vue.js"
+    ],
+    "softSkills": [
+      "Gestão de tempo",
+      "Liderança",
+      "Inteligência emocional",
+      "Comunicação",
+      "Empatia",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Scrum Master",
+        "inicio": "2018-04-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Analista de Segurança",
+        "inicio": "2022-08-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "GammaTech",
+        "cargo": "Analista de Segurança",
+        "inicio": "2019-07-01",
+        "fim": "2024-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Transformação Digital",
+        "instituicao": "UFRGS",
+        "ano": 2016
+      },
+      {
+        "curso": "Design Digital",
+        "instituicao": "ESPM",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 88",
+        "link": "https://github.com/user/projeto5",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional",
+      "HubSpot Certified",
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Blockchain",
+      "Energias Renováveis",
+      "Fintech",
+      "Big Data",
+      "IoT"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Fernanda Alves",
+    "foto": "./images/foto6.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Santos/SP",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "MongoDB",
+      "Kubernetes",
+      "Docker",
+      "Elasticsearch",
+      "AWS",
+      "Redis",
+      "C#"
+    ],
+    "softSkills": [
+      "Trabalho em equipe",
+      "Proatividade",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Consultor de TI",
+        "inicio": "2019-02-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Gestão de TI",
+        "instituicao": "UNICAMP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 87",
+        "link": "https://github.com/user/projeto78",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 19",
+        "link": "https://github.com/user/projeto34",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "Cibersegurança",
+      "Big Data",
+      "Biotecnologia",
+      "IA Ética"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Gabriel Rocha",
+    "foto": "./images/foto7.jpg",
+    "cargo": "Designer UX/UI",
+    "resumo": "Entusiasta de novas tecnologias",
+    "localizacao": "Vitória/ES",
+    "area": "Segurança da Informação",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "Elasticsearch",
+      "AWS",
+      "Kotlin"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Resolução de problemas",
+      "Liderança",
+      "Colaboração"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Engenheiro de Machine Learning",
+        "inicio": "2018-02-01",
+        "fim": "2024-07-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "PUC-SP",
+        "ano": 2024
+      },
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "UNICAMP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 2",
+        "link": "https://github.com/user/projeto89",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 45",
+        "link": "https://github.com/user/projeto45",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 27",
+        "link": "https://github.com/user/projeto24",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Big Data",
+      "Biotecnologia",
+      "Blockchain",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Helena Martins",
+    "foto": "./images/foto8.jpg",
+    "cargo": "Cientista de Dados",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "São Paulo/SP",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "Kubernetes",
+      "JavaScript",
+      "Figma",
+      "Adobe XD"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Inteligência emocional",
+      "Resiliência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "DevOps Engineer",
+        "inicio": "2019-03-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2018-01-01",
+        "fim": "2023-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "ITA",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 15",
+        "link": "https://github.com/user/projeto83",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 97",
+        "link": "https://github.com/user/projeto95",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 25",
+        "link": "https://github.com/user/projeto70",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified",
+      "CompTIA Security+",
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Realidade Virtual",
+      "Automação",
+      "Energias Renováveis",
+      "IoT"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Igor Ferreira",
+    "foto": "./images/foto9.jpg",
+    "cargo": "Coordenador de Inovação",
+    "resumo": "Expert em análise de dados",
+    "localizacao": "Vitória/ES",
+    "area": "Inteligência Artificial",
+    "habilidadesTecnicas": [
+      "TensorFlow",
+      "Adobe XD",
+      "Kotlin",
+      "GraphQL",
+      "PostgreSQL",
+      "Figma"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Resolução de problemas",
+      "Pensamento crítico",
+      "Colaboração",
+      "Criatividade",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "DevOps Engineer",
+        "inicio": "2018-03-01",
+        "fim": "2024-06-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2020-10-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Transformação Digital",
+        "instituicao": "USP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 34",
+        "link": "https://github.com/user/projeto52",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 16",
+        "link": "https://github.com/user/projeto58",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator",
+      "CompTIA Security+",
+      "Oracle Certified Professional",
+      "PMP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Saúde Digital",
+      "Cibersegurança",
+      "Blockchain"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Julia Souza",
+    "foto": "./images/foto10.jpg",
+    "cargo": "Designer UX/UI",
+    "resumo": "Solucionador de problemas complexos",
+    "localizacao": "Curitiba/PR",
+    "area": "Mobile",
+    "habilidadesTecnicas": [
+      "C#",
+      "Elasticsearch",
+      "Kubernetes",
+      "TypeScript",
+      "Vue.js",
+      "Git",
+      "Rust"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Inteligência emocional",
+      "Colaboração"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AlphaData",
+        "cargo": "Analista de Segurança",
+        "inicio": "2019-02-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "NexusIT",
+        "cargo": "Product Manager",
+        "inicio": "2018-10-01",
+        "fim": "2023-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "GammaTech",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2021-01-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "ITA",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 46",
+        "link": "https://github.com/user/projeto24",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Google Cloud Professional",
+      "Microsoft Azure Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "Biotecnologia"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Kevin Barbosa",
+    "foto": "./images/foto11.jpg",
+    "cargo": "Gerente de Projetos",
+    "resumo": "Focado em soluções escaláveis",
+    "localizacao": "Florianópolis/SC",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "PyTorch",
+      "C#",
+      "Rust",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Resiliência",
+      "Criatividade",
+      "Negociação",
+      "Proatividade",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2022-03-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "NexusIT",
+        "cargo": "DevOps Engineer",
+        "inicio": "2019-12-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "ITA",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 67",
+        "link": "https://github.com/user/projeto21",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 38",
+        "link": "https://github.com/user/projeto27",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Docker Certified",
+      "Salesforce Certified",
+      "CompTIA Security+"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Italiano",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "Cibersegurança",
+      "Sustentabilidade"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Laura Mendes",
+    "foto": "./images/foto12.jpg",
+    "cargo": "Coordenador de Inovação",
+    "resumo": "Entusiasta de novas tecnologias",
+    "localizacao": "Florianópolis/SC",
+    "area": "Finanças",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "Docker",
+      "Flutter",
+      "Go",
+      "SQL"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Colaboração",
+      "Criatividade",
+      "Resiliência",
+      "Empatia",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Cientista de Dados",
+        "inicio": "2020-03-01",
+        "fim": "2023-04-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Cientista de Dados",
+        "inicio": "2021-06-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Desenvolvedor Full Stack",
+        "inicio": "2020-12-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "FIAP",
+        "ano": 2022
+      },
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "ESPM",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 9",
+        "link": "https://github.com/user/projeto11",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 11",
+        "link": "https://github.com/user/projeto84",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Docker Certified",
+      "CompTIA Security+",
+      "Certified Scrum Master",
+      "HubSpot Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "Saúde Digital",
+      "Big Data",
+      "IA Ética",
+      "Biotecnologia"
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Marcos Ribeiro",
+    "foto": "./images/foto13.jpg",
+    "cargo": "Gerente de Projetos",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Brasília/DF",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "Swift",
+      "Elasticsearch",
+      "Flutter",
+      "Python",
+      "JavaScript",
+      "Azure",
+      "Node.js",
+      "Redis"
+    ],
+    "softSkills": [
+      "Mentoria",
+      "Inteligência emocional",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "DevOps Engineer",
+        "inicio": "2021-01-01",
+        "fim": "2024-04-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "NexusIT",
+        "cargo": "Especialista em IA",
+        "inicio": "2018-01-01",
+        "fim": "2024-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "Insper",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 30",
+        "link": "https://github.com/user/projeto47",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 80",
+        "link": "https://github.com/user/projeto72",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Certified Scrum Master",
+      "HubSpot Certified",
+      "Salesforce Certified",
+      "PMP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "Big Data",
+      "Robótica",
+      "Sustentabilidade",
+      "IoT"
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Natalia Cardoso",
+    "foto": "./images/foto14.jpg",
+    "cargo": "Especialista em IA",
+    "resumo": "Solucionador de problemas complexos",
+    "localizacao": "Salvador/BA",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "Vue.js",
+      "PostgreSQL",
+      "C#",
+      "Redis",
+      "Docker"
+    ],
+    "softSkills": [
+      "Gestão de tempo",
+      "Comunicação",
+      "Liderança",
+      "Empatia",
+      "Criatividade",
+      "Mentoria"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AlphaData",
+        "cargo": "Tech Lead",
+        "inicio": "2021-03-01",
+        "fim": "2024-12-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "FGV",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 19",
+        "link": "https://github.com/user/projeto23",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 44",
+        "link": "https://github.com/user/projeto50",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator",
+      "Google Cloud Professional",
+      "Kubernetes Administrator",
+      "CompTIA Security+"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Blockchain",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "Otavio Pinto",
+    "foto": "./images/foto15.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Especialista em transformação digital",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "TI",
+    "habilidadesTecnicas": [
+      "React",
+      "MongoDB",
+      "Angular",
+      "PostgreSQL",
+      "Figma"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Liderança",
+      "Inteligência emocional",
+      "Colaboração",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2019-05-01",
+        "fim": "2023-06-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Gerente de Projetos",
+        "inicio": "2018-03-01",
+        "fim": "2023-09-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CloudSystems",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2018-05-01",
+        "fim": "2024-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "Mackenzie",
+        "ano": 2023
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 52",
+        "link": "https://github.com/user/projeto99",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "Energias Renováveis"
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Patricia Gomes",
+    "foto": "./images/foto16.jpg",
+    "cargo": "Coordenador de Inovação",
+    "resumo": "Criativo e orientado a resultados",
+    "localizacao": "São Paulo/SP",
+    "area": "Saúde",
+    "habilidadesTecnicas": [
+      "Docker",
+      "PostgreSQL",
+      "Kotlin",
+      "C#",
+      "Python",
+      "Git",
+      "Vue.js"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Negociação",
+      "Comunicação",
+      "Mentoria",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QuantumDev",
+        "cargo": "Product Manager",
+        "inicio": "2020-10-01",
+        "fim": "2024-02-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design Digital",
+        "instituicao": "IME",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 95",
+        "link": "https://github.com/user/projeto5",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 55",
+        "link": "https://github.com/user/projeto18",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "IA Ética",
+      "Biotecnologia",
+      "Educação"
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Rafael Dias",
+    "foto": "./images/foto17.jpg",
+    "cargo": "Analista de Segurança",
+    "resumo": "Especialista em transformação digital",
+    "localizacao": "Florianópolis/SC",
+    "area": "Segurança da Informação",
+    "habilidadesTecnicas": [
+      "Adobe XD",
+      "Java",
+      "PostgreSQL",
+      "TypeScript",
+      "SQL",
+      "Figma",
+      "GraphQL"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Empatia",
+      "Colaboração"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Especialista em IA",
+        "inicio": "2021-06-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Tech Lead",
+        "inicio": "2020-11-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "AlphaData",
+        "cargo": "Especialista em Cloud Computing",
+        "inicio": "2020-05-01",
+        "fim": "2023-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Segurança da Informação",
+        "instituicao": "UNICAMP",
+        "ano": 2016
+      },
+      {
+        "curso": "Design Digital",
+        "instituicao": "USP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 54",
+        "link": "https://github.com/user/projeto31",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 95",
+        "link": "https://github.com/user/projeto36",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Docker Certified",
+      "Salesforce Certified",
+      "Microsoft Azure Administrator",
+      "Google Cloud Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "Energias Renováveis",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Sabrina Moura",
+    "foto": "./images/foto18.jpg",
+    "cargo": "Especialista em IA",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Fortaleza/CE",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "JavaScript",
+      "MongoDB",
+      "Flutter",
+      "Rust",
+      "React",
+      "Git",
+      "Elasticsearch",
+      "GraphQL"
+    ],
+    "softSkills": [
+      "Resiliência",
+      "Comunicação",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "BetaSoft",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2022-10-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "Mackenzie",
+        "ano": 2018
+      },
+      {
+        "curso": "Design de Interação",
+        "instituicao": "ITA",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 23",
+        "link": "https://github.com/user/projeto59",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 20",
+        "link": "https://github.com/user/projeto15",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 39",
+        "link": "https://github.com/user/projeto18",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "PMP",
+      "Microsoft Azure Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "IA Ética",
+      "Educação",
+      "Fintech",
+      "IoT"
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Thiago Nunes",
+    "foto": "./images/foto19.jpg",
+    "cargo": "Engenheiro de Machine Learning",
+    "resumo": "Profissional com visão estratégica",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "DevOps",
+    "habilidadesTecnicas": [
+      "Go",
+      "GraphQL",
+      "Git",
+      "Figma",
+      "Azure",
+      "Swift",
+      "MongoDB",
+      "Flutter"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Criatividade",
+      "Trabalho em equipe",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AlphaData",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2022-01-01",
+        "fim": "2023-12-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "QuantumDev",
+        "cargo": "DevOps Engineer",
+        "inicio": "2018-07-01",
+        "fim": "2024-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Segurança da Informação",
+        "instituicao": "ITA",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 92",
+        "link": "https://github.com/user/projeto92",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 68",
+        "link": "https://github.com/user/projeto90",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 98",
+        "link": "https://github.com/user/projeto69",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified",
+      "Kubernetes Administrator",
+      "Certified Scrum Master"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Italiano",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "Biotecnologia",
+      "IA Ética",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Ursula Freitas",
+    "foto": "./images/foto20.jpg",
+    "cargo": "Scrum Master",
+    "resumo": "Comprometido com excelência",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Inteligência Artificial",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "Angular",
+      "PostgreSQL",
+      "Git",
+      "MongoDB",
+      "Figma",
+      "Azure",
+      "AWS"
+    ],
+    "softSkills": [
+      "Mentoria",
+      "Resolução de problemas",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AILabs",
+        "cargo": "Designer de Produto",
+        "inicio": "2022-10-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Scrum Master",
+        "inicio": "2022-01-01",
+        "fim": "2023-09-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "GammaTech",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2021-12-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design de Interação",
+        "instituicao": "Mackenzie",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 92",
+        "link": "https://github.com/user/projeto78",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "HubSpot Certified",
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Biotecnologia",
+      "Fintech",
+      "Cibersegurança"
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Victor Campos",
+    "foto": "./images/foto21.jpg",
+    "cargo": "Cientista de Dados",
+    "resumo": "Criativo e orientado a resultados",
+    "localizacao": "Salvador/BA",
+    "area": "Saúde",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "TypeScript",
+      "Figma",
+      "SQL"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Resolução de problemas",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Desenvolvedor Full Stack",
+        "inicio": "2022-05-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "UFRJ",
+        "ano": 2021
+      },
+      {
+        "curso": "Pós-graduação em DevOps",
+        "instituicao": "Insper",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 37",
+        "link": "https://github.com/user/projeto72",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 67",
+        "link": "https://github.com/user/projeto10",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 29",
+        "link": "https://github.com/user/projeto5",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Kubernetes Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Cibersegurança",
+      "Robótica",
+      "Big Data",
+      "Educação",
+      "Blockchain"
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Wanda Araujo",
+    "foto": "./images/foto22.jpg",
+    "cargo": "Engenheiro de Machine Learning",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Florianópolis/SC",
+    "area": "TI",
+    "habilidadesTecnicas": [
+      "TensorFlow",
+      "PyTorch",
+      "Go",
+      "Node.js",
+      "Azure",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Gestão de tempo",
+      "Criatividade",
+      "Liderança",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Especialista em IA",
+        "inicio": "2018-03-01",
+        "fim": "2023-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Segurança da Informação",
+        "instituicao": "Insper",
+        "ano": 2024
+      },
+      {
+        "curso": "Engenharia da Computação",
+        "instituicao": "Insper",
+        "ano": 2023
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 84",
+        "link": "https://github.com/user/projeto79",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 81",
+        "link": "https://github.com/user/projeto6",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 35",
+        "link": "https://github.com/user/projeto94",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "CISSP",
+      "Google Cloud Professional",
+      "PMP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "Sustentabilidade",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Xavier Teixeira",
+    "foto": "./images/foto23.jpg",
+    "cargo": "Desenvolvedor Full Stack",
+    "resumo": "Profissional com visão estratégica",
+    "localizacao": "Vitória/ES",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Rust",
+      "AWS",
+      "Elasticsearch",
+      "Vue.js",
+      "SQL",
+      "PyTorch",
+      "JavaScript",
+      "Redis"
+    ],
+    "softSkills": [
+      "Mentoria",
+      "Inteligência emocional",
+      "Resolução de problemas",
+      "Gestão de tempo",
+      "Colaboração",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Consultor de TI",
+        "inicio": "2022-11-01",
+        "fim": "2023-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "InnovaSoft",
+        "cargo": "Designer UX/UI",
+        "inicio": "2020-09-01",
+        "fim": "2023-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design de Interação",
+        "instituicao": "USP",
+        "ano": 2017
+      },
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "USP",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 3",
+        "link": "https://github.com/user/projeto3",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 33",
+        "link": "https://github.com/user/projeto10",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 88",
+        "link": "https://github.com/user/projeto66",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "CompTIA Security+"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "Big Data",
+      "IoT",
+      "Educação",
+      "Automação",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Yasmin Correia",
+    "foto": "./images/foto24.jpg",
+    "cargo": "Gerente de Projetos",
+    "resumo": "Focado em soluções escaláveis",
+    "localizacao": "Manaus/AM",
+    "area": "Finanças",
+    "habilidadesTecnicas": [
+      "Go",
+      "Adobe XD",
+      "PostgreSQL",
+      "Vue.js"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Colaboração",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2018-01-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CodeMasters",
+        "cargo": "Especialista em Cloud Computing",
+        "inicio": "2020-02-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Dados",
+        "instituicao": "USP",
+        "ano": 2018
+      },
+      {
+        "curso": "Pós-graduação em DevOps",
+        "instituicao": "UFRGS",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 67",
+        "link": "https://github.com/user/projeto99",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional",
+      "PMP",
+      "Kubernetes Administrator",
+      "CISSP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Robótica",
+      "IA Ética"
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Zeca Monteiro",
+    "foto": "./images/foto25.jpg",
+    "cargo": "Tech Lead",
+    "resumo": "Profissional com visão estratégica",
+    "localizacao": "Curitiba/PR",
+    "area": "Engenharia",
+    "habilidadesTecnicas": [
+      "Azure",
+      "Node.js",
+      "PyTorch",
+      "Figma",
+      "Swift"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Liderança",
+      "Inteligência emocional",
+      "Criatividade",
+      "Trabalho em equipe",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Analista de Segurança",
+        "inicio": "2020-11-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "QuantumDev",
+        "cargo": "Scrum Master",
+        "inicio": "2021-07-01",
+        "fim": "2024-04-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CodeMasters",
+        "cargo": "DevOps Engineer",
+        "inicio": "2019-12-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "UFMG",
+        "ano": 2024
+      },
+      {
+        "curso": "Segurança da Informação",
+        "instituicao": "PUC-SP",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 99",
+        "link": "https://github.com/user/projeto24",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 83",
+        "link": "https://github.com/user/projeto59",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Certified Scrum Master"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Automação",
+      "Educação",
+      "Big Data",
+      "Biotecnologia"
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Amanda Pereira",
+    "foto": "./images/foto26.jpg",
+    "cargo": "Especialista em Cloud Computing",
+    "resumo": "Focado em soluções escaláveis",
+    "localizacao": "Recife/PE",
+    "area": "Cloud Computing",
+    "habilidadesTecnicas": [
+      "Go",
+      "TensorFlow",
+      "Rust",
+      "Adobe XD",
+      "Swift",
+      "MongoDB",
+      "PyTorch",
+      "Docker"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Inteligência emocional",
+      "Resolução de problemas",
+      "Gestão de tempo",
+      "Adaptabilidade",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "Coordenador de Inovação",
+        "inicio": "2022-09-01",
+        "fim": "2023-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "Insper",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 43",
+        "link": "https://github.com/user/projeto56",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "HubSpot Certified",
+      "Google Cloud Professional",
+      "CISSP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Automação",
+      "IA Ética",
+      "IoT",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Bernardo Vieira",
+    "foto": "./images/foto27.jpg",
+    "cargo": "Cientista de Dados",
+    "resumo": "Comprometido com excelência",
+    "localizacao": "Vitória/ES",
+    "area": "Ciência de Dados",
+    "habilidadesTecnicas": [
+      "Docker",
+      "Go",
+      "Swift",
+      "Kubernetes",
+      "C#",
+      "Redis",
+      "PyTorch"
+    ],
+    "softSkills": [
+      "Mentoria",
+      "Colaboração",
+      "Resiliência",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Gerente de Projetos",
+        "inicio": "2019-11-01",
+        "fim": "2023-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Desenvolvedor Mobile",
+        "inicio": "2022-06-01",
+        "fim": "2023-09-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Transformação Digital",
+        "instituicao": "Insper",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 81",
+        "link": "https://github.com/user/projeto38",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "HubSpot Certified",
+      "Docker Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "IA Ética",
+      "Robótica",
+      "Saúde Digital",
+      "Realidade Virtual"
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Camila Castro",
+    "foto": "./images/foto28.jpg",
+    "cargo": "Tech Lead",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Ciência de Dados",
+    "habilidadesTecnicas": [
+      "Docker",
+      "Go",
+      "JavaScript",
+      "Angular"
+    ],
+    "softSkills": [
+      "Inteligência emocional",
+      "Liderança",
+      "Gestão de tempo",
+      "Mentoria",
+      "Empatia",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Designer de Produto",
+        "inicio": "2021-12-01",
+        "fim": "2024-02-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Cientista de Dados",
+        "inicio": "2020-01-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2022-06-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UFMG",
+        "ano": 2023
+      },
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "Insper",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 16",
+        "link": "https://github.com/user/projeto14",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Blockchain",
+      "Biotecnologia"
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Daniel Ramos",
+    "foto": "./images/foto29.jpg",
+    "cargo": "Tech Lead",
+    "resumo": "Expert em análise de dados",
+    "localizacao": "São Paulo/SP",
+    "area": "Cloud Computing",
+    "habilidadesTecnicas": [
+      "React",
+      "GraphQL",
+      "Redis",
+      "AWS",
+      "Figma",
+      "Go"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Inteligência emocional",
+      "Negociação",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MobileTech",
+        "cargo": "Tech Lead",
+        "inicio": "2020-10-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design de Interação",
+        "instituicao": "UFMG",
+        "ano": 2022
+      },
+      {
+        "curso": "Design de Interação",
+        "instituicao": "ESPM",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 91",
+        "link": "https://github.com/user/projeto60",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Google Cloud Professional",
+      "AWS Certified Solutions Architect",
+      "PMP",
+      "Microsoft Azure Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Realidade Virtual",
+      "Blockchain"
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "Elisa Cunha",
+    "foto": "./images/foto30.jpg",
+    "cargo": "Arquiteto de Soluções",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "Santos/SP",
+    "area": "Engenharia",
+    "habilidadesTecnicas": [
+      "TypeScript",
+      "Angular",
+      "Git",
+      "Adobe XD"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Trabalho em equipe",
+      "Negociação",
+      "Proatividade",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QuantumDev",
+        "cargo": "Analista de Segurança",
+        "inicio": "2020-07-01",
+        "fim": "2023-04-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "FIAP",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 1",
+        "link": "https://github.com/user/projeto32",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 85",
+        "link": "https://github.com/user/projeto44",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 40",
+        "link": "https://github.com/user/projeto16",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "PMP",
+      "CompTIA Security+",
+      "CISSP",
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Cibersegurança",
+      "IoT"
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Felipe Azevedo",
+    "foto": "./images/foto31.jpg",
+    "cargo": "Desenvolvedor Full Stack",
+    "resumo": "Comprometido com excelência",
+    "localizacao": "Santos/SP",
+    "area": "Engenharia",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "JavaScript",
+      "Angular",
+      "Redis",
+      "TypeScript",
+      "Git",
+      "Swift",
+      "PyTorch"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Inteligência emocional",
+      "Trabalho em equipe",
+      "Colaboração"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Analista de Dados",
+        "inicio": "2022-01-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Scrum Master",
+        "inicio": "2022-10-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "MobileTech",
+        "cargo": "Engenheiro de Software",
+        "inicio": "2022-08-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "PUC-SP",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 21",
+        "link": "https://github.com/user/projeto57",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Google Cloud Professional",
+      "AWS Certified Solutions Architect",
+      "Certified Scrum Master"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "Automação",
+      "Fintech"
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Giovana Lopes",
+    "foto": "./images/foto32.jpg",
+    "cargo": "Arquiteto de Soluções",
+    "resumo": "Expert em análise de dados",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "Swift",
+      "Figma",
+      "Node.js",
+      "React",
+      "Java",
+      "JavaScript",
+      "GraphQL"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Mentoria",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Scrum Master",
+        "inicio": "2019-01-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2018-02-01",
+        "fim": "2024-04-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design Digital",
+        "instituicao": "ESPM",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 50",
+        "link": "https://github.com/user/projeto20",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator",
+      "CISSP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Blockchain",
+      "Energias Renováveis",
+      "Robótica"
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Henrique Melo",
+    "foto": "./images/foto33.jpg",
+    "cargo": "Designer de Produto",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "Brasília/DF",
+    "area": "Saúde",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "PostgreSQL",
+      "Flutter",
+      "Swift",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Colaboração",
+      "Mentoria",
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Liderança",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Cientista de Dados",
+        "inicio": "2018-09-01",
+        "fim": "2024-02-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CloudSystems",
+        "cargo": "Especialista em Cloud Computing",
+        "inicio": "2021-09-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "InnovaSoft",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2022-09-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "IME",
+        "ano": 2024
+      },
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "UNICAMP",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 42",
+        "link": "https://github.com/user/projeto34",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "CompTIA Security+",
+      "Google Cloud Professional",
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Robótica",
+      "Cibersegurança",
+      "Biotecnologia"
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Isabela Carvalho",
+    "foto": "./images/foto34.jpg",
+    "cargo": "Arquiteto de Soluções",
+    "resumo": "Criativo e orientado a resultados",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "Angular",
+      "PyTorch",
+      "Java",
+      "Azure",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Adaptabilidade",
+      "Mentoria"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CloudSystems",
+        "cargo": "Cientista de Dados",
+        "inicio": "2018-03-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Transformação Digital",
+        "instituicao": "FIAP",
+        "ano": 2016
+      },
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "FIAP",
+        "ano": 2023
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 32",
+        "link": "https://github.com/user/projeto48",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 46",
+        "link": "https://github.com/user/projeto63",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator",
+      "Docker Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Blockchain",
+      "Educação"
+    ]
+  },
+  {
+    "id": 35,
+    "nome": "João Barros",
+    "foto": "./images/foto35.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Expert em análise de dados",
+    "localizacao": "Santos/SP",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Flutter",
+      "Python",
+      "Kubernetes",
+      "PyTorch"
+    ],
+    "softSkills": [
+      "Colaboração",
+      "Liderança",
+      "Comunicação",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MobileTech",
+        "cargo": "Designer de Produto",
+        "inicio": "2020-12-01",
+        "fim": "2023-12-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "NexusIT",
+        "cargo": "Desenvolvedor Full Stack",
+        "inicio": "2019-05-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "NexusIT",
+        "cargo": "Consultor de TI",
+        "inicio": "2018-02-01",
+        "fim": "2024-06-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Segurança da Informação",
+        "instituicao": "UFSC",
+        "ano": 2023
+      },
+      {
+        "curso": "Design de Interação",
+        "instituicao": "FGV",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 50",
+        "link": "https://github.com/user/projeto10",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 20",
+        "link": "https://github.com/user/projeto13",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 61",
+        "link": "https://github.com/user/projeto19",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional",
+      "Kubernetes Administrator",
+      "Google Cloud Professional",
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Italiano",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "Fintech"
+    ]
+  },
+  {
+    "id": 36,
+    "nome": "Karina Farias",
+    "foto": "./images/foto36.jpg",
+    "cargo": "Consultor de TI",
+    "resumo": "Focado em soluções escaláveis",
+    "localizacao": "Fortaleza/CE",
+    "area": "Inteligência Artificial",
+    "habilidadesTecnicas": [
+      "Figma",
+      "MongoDB",
+      "Swift",
+      "Elasticsearch",
+      "Flutter",
+      "JavaScript",
+      "Kotlin",
+      "TensorFlow"
+    ],
+    "softSkills": [
+      "Resiliência",
+      "Colaboração",
+      "Pensamento crítico",
+      "Negociação",
+      "Comunicação",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Engenheiro de Machine Learning",
+        "inicio": "2020-11-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CodeMasters",
+        "cargo": "Analista de Dados",
+        "inicio": "2019-08-01",
+        "fim": "2024-09-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Dados",
+        "instituicao": "Mackenzie",
+        "ano": 2023
+      },
+      {
+        "curso": "Engenharia de Dados",
+        "instituicao": "ITA",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 80",
+        "link": "https://github.com/user/projeto66",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 30",
+        "link": "https://github.com/user/projeto24",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 88",
+        "link": "https://github.com/user/projeto58",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "AWS Certified Solutions Architect",
+      "Docker Certified",
+      "CISSP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Realidade Virtual",
+      "Educação"
+    ]
+  },
+  {
+    "id": 37,
+    "nome": "Leonardo Moraes",
+    "foto": "./images/foto37.jpg",
+    "cargo": "Scrum Master",
+    "resumo": "Especialista em transformação digital",
+    "localizacao": "Brasília/DF",
+    "area": "Segurança da Informação",
+    "habilidadesTecnicas": [
+      "C#",
+      "Redis",
+      "Azure",
+      "Docker",
+      "Vue.js",
+      "Node.js",
+      "React"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Criatividade",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AILabs",
+        "cargo": "Coordenador de Inovação",
+        "inicio": "2022-07-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Desenvolvedor Mobile",
+        "inicio": "2019-06-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Designer de Produto",
+        "inicio": "2019-03-01",
+        "fim": "2024-07-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Especialização em UX Design",
+        "instituicao": "USP",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 96",
+        "link": "https://github.com/user/projeto73",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 75",
+        "link": "https://github.com/user/projeto3",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 11",
+        "link": "https://github.com/user/projeto39",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator",
+      "CISSP",
+      "HubSpot Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Robótica",
+      "Saúde Digital",
+      "Big Data",
+      "IA Ética",
+      "IoT"
+    ]
+  },
+  {
+    "id": 38,
+    "nome": "Mariana Duarte",
+    "foto": "./images/foto38.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Entusiasta de novas tecnologias",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Ciência de Dados",
+    "habilidadesTecnicas": [
+      "C#",
+      "Docker",
+      "Git",
+      "GraphQL",
+      "Angular",
+      "Vue.js"
+    ],
+    "softSkills": [
+      "Resiliência",
+      "Colaboração",
+      "Mentoria",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataVision",
+        "cargo": "Cientista de Dados",
+        "inicio": "2022-10-01",
+        "fim": "2024-07-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "USP",
+        "ano": 2021
+      },
+      {
+        "curso": "Design Digital",
+        "instituicao": "PUC-SP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 3",
+        "link": "https://github.com/user/projeto64",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional",
+      "Salesforce Certified",
+      "Docker Certified",
+      "HubSpot Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "Automação",
+      "Energias Renováveis"
+    ]
+  },
+  {
+    "id": 39,
+    "nome": "Nicolas Batista",
+    "foto": "./images/foto39.jpg",
+    "cargo": "Engenheiro de Machine Learning",
+    "resumo": "Solucionador de problemas complexos",
+    "localizacao": "Vitória/ES",
+    "area": "Mobile",
+    "habilidadesTecnicas": [
+      "Swift",
+      "Go",
+      "Elasticsearch",
+      "MongoDB",
+      "Figma",
+      "GraphQL",
+      "Azure",
+      "C#"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Gestão de tempo",
+      "Pensamento crítico",
+      "Proatividade",
+      "Liderança",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "GammaTech",
+        "cargo": "Consultor de TI",
+        "inicio": "2020-01-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2022-12-01",
+        "fim": "2024-09-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "BetaSoft",
+        "cargo": "Especialista em IA",
+        "inicio": "2022-09-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "UFRGS",
+        "ano": 2024
+      },
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "FGV",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 3",
+        "link": "https://github.com/user/projeto8",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 58",
+        "link": "https://github.com/user/projeto46",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Google Cloud Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "Realidade Virtual"
+    ]
+  },
+  {
+    "id": 40,
+    "nome": "Olivia Rodrigues",
+    "foto": "./images/foto40.jpg",
+    "cargo": "Analista de Business Intelligence",
+    "resumo": "Expert em análise de dados",
+    "localizacao": "Brasília/DF",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "JavaScript",
+      "Adobe XD",
+      "Redis",
+      "PyTorch",
+      "Flutter",
+      "SQL",
+      "Kubernetes",
+      "Figma"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Criatividade",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataVision",
+        "cargo": "DevOps Engineer",
+        "inicio": "2021-09-01",
+        "fim": "2024-06-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Gestão de Projetos",
+        "instituicao": "UFMG",
+        "ano": 2023
+      },
+      {
+        "curso": "Engenharia de Dados",
+        "instituicao": "UFSC",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 70",
+        "link": "https://github.com/user/projeto26",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 71",
+        "link": "https://github.com/user/projeto84",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 12",
+        "link": "https://github.com/user/projeto1",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Certified Scrum Master",
+      "Google Cloud Professional",
+      "CompTIA Security+",
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IA Ética",
+      "Biotecnologia"
+    ]
+  },
+  {
+    "id": 41,
+    "nome": "Paulo Santana",
+    "foto": "./images/foto41.jpg",
+    "cargo": "Analista de Segurança",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "Brasília/DF",
+    "area": "Finanças",
+    "habilidadesTecnicas": [
+      "React",
+      "Python",
+      "Figma",
+      "Java",
+      "TypeScript",
+      "Kotlin"
+    ],
+    "softSkills": [
+      "Liderança",
+      "Inteligência emocional",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AlphaData",
+        "cargo": "Engenheiro de Machine Learning",
+        "inicio": "2022-12-01",
+        "fim": "2023-02-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DataVision",
+        "cargo": "Especialista em IA",
+        "inicio": "2022-01-01",
+        "fim": "2023-10-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Transformação Digital",
+        "instituicao": "FGV",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 30",
+        "link": "https://github.com/user/projeto7",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 84",
+        "link": "https://github.com/user/projeto100",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "HubSpot Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Automação",
+      "Robótica",
+      "Blockchain",
+      "Fintech",
+      "Realidade Virtual"
+    ]
+  },
+  {
+    "id": 42,
+    "nome": "Quezia Macedo",
+    "foto": "./images/foto42.jpg",
+    "cargo": "Scrum Master",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "Brasília/DF",
+    "area": "Cloud Computing",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "JavaScript",
+      "C#",
+      "Java",
+      "React",
+      "Adobe XD"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Colaboração",
+      "Mentoria",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MobileTech",
+        "cargo": "Engenheiro de Software",
+        "inicio": "2018-10-01",
+        "fim": "2023-06-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CodeMasters",
+        "cargo": "Designer UX/UI",
+        "inicio": "2020-03-01",
+        "fim": "2024-06-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "ITA",
+        "ano": 2023
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 15",
+        "link": "https://github.com/user/projeto51",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 78",
+        "link": "https://github.com/user/projeto32",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "PMP",
+      "Microsoft Azure Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IA Ética",
+      "Robótica"
+    ]
+  },
+  {
+    "id": 43,
+    "nome": "Rodrigo Nascimento",
+    "foto": "./images/foto43.jpg",
+    "cargo": "Especialista em Cloud Computing",
+    "resumo": "Especialista em transformação digital",
+    "localizacao": "Santos/SP",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Flutter",
+      "Swift",
+      "PyTorch",
+      "MongoDB",
+      "React",
+      "C#"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Liderança",
+      "Gestão de tempo"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AlphaData",
+        "cargo": "Product Manager",
+        "inicio": "2018-07-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Consultor de TI",
+        "inicio": "2018-11-01",
+        "fim": "2023-10-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design de Interação",
+        "instituicao": "USP",
+        "ano": 2018
+      },
+      {
+        "curso": "Design de Interação",
+        "instituicao": "FIAP",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 14",
+        "link": "https://github.com/user/projeto57",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "HubSpot Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IA Ética",
+      "IoT",
+      "Robótica",
+      "Automação",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 44,
+    "nome": "Sofia Cavalcanti",
+    "foto": "./images/foto44.jpg",
+    "cargo": "Tech Lead",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Florianópolis/SC",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Java",
+      "Docker",
+      "Swift",
+      "JavaScript",
+      "PyTorch",
+      "Azure"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Criatividade",
+      "Liderança",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Especialista em Cloud Computing",
+        "inicio": "2020-08-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Scrum Master",
+        "inicio": "2022-03-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia da Computação",
+        "instituicao": "Insper",
+        "ano": 2022
+      },
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "Mackenzie",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 2",
+        "link": "https://github.com/user/projeto3",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 49",
+        "link": "https://github.com/user/projeto25",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified",
+      "Kubernetes Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "Robótica",
+      "Fintech",
+      "IA Ética",
+      "Blockchain"
+    ]
+  },
+  {
+    "id": 45,
+    "nome": "Tiago Rezende",
+    "foto": "./images/foto45.jpg",
+    "cargo": "Tech Lead",
+    "resumo": "Criativo e orientado a resultados",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Git",
+      "Node.js",
+      "TypeScript",
+      "Rust",
+      "Go",
+      "JavaScript",
+      "MongoDB",
+      "Angular"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Resiliência",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Especialista em IA",
+        "inicio": "2020-01-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Pós-graduação em DevOps",
+        "instituicao": "UNICAMP",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 57",
+        "link": "https://github.com/user/projeto65",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Kubernetes Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "Biotecnologia",
+      "Blockchain",
+      "Big Data"
+    ]
+  },
+  {
+    "id": 46,
+    "nome": "Valentina Fonseca",
+    "foto": "./images/foto46.jpg",
+    "cargo": "Designer UX/UI",
+    "resumo": "Profissional com visão estratégica",
+    "localizacao": "Fortaleza/CE",
+    "area": "DevOps",
+    "habilidadesTecnicas": [
+      "PyTorch",
+      "SQL",
+      "MongoDB",
+      "Adobe XD",
+      "Azure",
+      "Java",
+      "Docker"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Inteligência emocional",
+      "Colaboração",
+      "Trabalho em equipe",
+      "Empatia",
+      "Mentoria"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MobileTech",
+        "cargo": "Designer UX/UI",
+        "inicio": "2022-08-01",
+        "fim": "2023-04-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DataVision",
+        "cargo": "Cientista de Dados",
+        "inicio": "2018-02-01",
+        "fim": "2023-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "AILabs",
+        "cargo": "Desenvolvedor Mobile",
+        "inicio": "2018-02-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design Digital",
+        "instituicao": "UFRGS",
+        "ano": 2015
+      },
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "UnB",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 1",
+        "link": "https://github.com/user/projeto80",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 84",
+        "link": "https://github.com/user/projeto81",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Kubernetes Administrator",
+      "HubSpot Certified",
+      "AWS Certified Solutions Architect"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "IA Ética",
+      "Blockchain"
+    ]
+  },
+  {
+    "id": 47,
+    "nome": "Wagner Pires",
+    "foto": "./images/foto47.jpg",
+    "cargo": "Analista de Dados",
+    "resumo": "Comprometido com excelência",
+    "localizacao": "Vitória/ES",
+    "area": "Finanças",
+    "habilidadesTecnicas": [
+      "TypeScript",
+      "Azure",
+      "Python",
+      "Java",
+      "Docker",
+      "Rust",
+      "Node.js",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Resiliência",
+      "Adaptabilidade",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MobileTech",
+        "cargo": "Scrum Master",
+        "inicio": "2020-12-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "UFRJ",
+        "ano": 2021
+      },
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "FGV",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 45",
+        "link": "https://github.com/user/projeto88",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 43",
+        "link": "https://github.com/user/projeto53",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 47",
+        "link": "https://github.com/user/projeto58",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "AWS Certified Solutions Architect",
+      "PMP",
+      "HubSpot Certified",
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Saúde Digital",
+      "Sustentabilidade"
+    ]
+  },
+  {
+    "id": 48,
+    "nome": "Xuxa Tavares",
+    "foto": "./images/foto48.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "Campinas/SP",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "PyTorch",
+      "Adobe XD",
+      "Elasticsearch",
+      "AWS",
+      "Rust",
+      "TensorFlow",
+      "Angular"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Mentoria",
+      "Inteligência emocional",
+      "Colaboração",
+      "Empatia",
+      "Gestão de tempo"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2020-10-01",
+        "fim": "2023-12-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "CloudSystems",
+        "cargo": "Especialista em IA",
+        "inicio": "2018-10-01",
+        "fim": "2024-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Engenheiro de Software",
+        "inicio": "2018-02-01",
+        "fim": "2024-12-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Gestão de TI",
+        "instituicao": "FGV",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 47",
+        "link": "https://github.com/user/projeto54",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 49",
+        "link": "https://github.com/user/projeto24",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional",
+      "Microsoft Azure Administrator",
+      "PMP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Big Data",
+      "Fintech"
+    ]
+  },
+  {
+    "id": 49,
+    "nome": "Yuri Andrade",
+    "foto": "./images/foto49.jpg",
+    "cargo": "Consultor de TI",
+    "resumo": "Comprometido com excelência",
+    "localizacao": "Santos/SP",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "Kotlin",
+      "GraphQL",
+      "Docker",
+      "C#",
+      "PyTorch",
+      "Rust"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Proatividade",
+      "Gestão de tempo",
+      "Empatia",
+      "Negociação",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CodeMasters",
+        "cargo": "Desenvolvedor Full Stack",
+        "inicio": "2018-04-01",
+        "fim": "2023-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Analista de Segurança",
+        "inicio": "2020-05-01",
+        "fim": "2023-11-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "MobileTech",
+        "cargo": "Scrum Master",
+        "inicio": "2018-04-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "UFRJ",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 77",
+        "link": "https://github.com/user/projeto22",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 35",
+        "link": "https://github.com/user/projeto44",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "CompTIA Security+",
+      "Google Cloud Professional",
+      "Docker Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Big Data",
+      "IoT",
+      "Educação",
+      "Sustentabilidade"
+    ]
+  },
+  {
+    "id": 50,
+    "nome": "Zilda Nogueira",
+    "foto": "./images/foto50.jpg",
+    "cargo": "Consultor de TI",
+    "resumo": "Solucionador de problemas complexos",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "Go",
+      "MongoDB",
+      "JavaScript",
+      "Swift",
+      "Vue.js",
+      "Git"
+    ],
+    "softSkills": [
+      "Gestão de tempo",
+      "Comunicação",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2018-06-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2021-02-01",
+        "fim": "2024-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "InnovaSoft",
+        "cargo": "Scrum Master",
+        "inicio": "2021-08-01",
+        "fim": "2023-02-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "IME",
+        "ano": 2020
+      },
+      {
+        "curso": "Sistemas de Informação",
+        "instituicao": "UNICAMP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 70",
+        "link": "https://github.com/user/projeto17",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Microsoft Azure Administrator",
+      "CISSP",
+      "Kubernetes Administrator"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Francês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Blockchain",
+      "Fintech",
+      "Realidade Virtual"
+    ]
+  },
+  {
+    "id": 51,
+    "nome": "Andre Borges",
+    "foto": "./images/foto51.jpg",
+    "cargo": "Cientista de Dados",
+    "resumo": "Solucionador de problemas complexos",
+    "localizacao": "Salvador/BA",
+    "area": "Inteligência Artificial",
+    "habilidadesTecnicas": [
+      "Go",
+      "C#",
+      "Python",
+      "Figma",
+      "Kotlin",
+      "Flutter",
+      "TensorFlow",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Inteligência emocional",
+      "Comunicação",
+      "Adaptabilidade",
+      "Colaboração"
+    ],
+    "experiencias": [
+      {
+        "empresa": "GammaTech",
+        "cargo": "Gerente de Projetos",
+        "inicio": "2022-05-01",
+        "fim": "2023-02-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "MobileTech",
+        "cargo": "Gerente de Projetos",
+        "inicio": "2022-11-01",
+        "fim": "2024-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Especialização em UX Design",
+        "instituicao": "Insper",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 96",
+        "link": "https://github.com/user/projeto50",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 48",
+        "link": "https://github.com/user/projeto93",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 3",
+        "link": "https://github.com/user/projeto69",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "CISSP",
+      "Microsoft Azure Administrator",
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Cibersegurança",
+      "Blockchain"
+    ]
+  },
+  {
+    "id": 52,
+    "nome": "Beatriz Siqueira",
+    "foto": "./images/foto52.jpg",
+    "cargo": "Gerente de Projetos",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Manaus/AM",
+    "area": "Mobile",
+    "habilidadesTecnicas": [
+      "SQL",
+      "React",
+      "Redis",
+      "Vue.js",
+      "C#",
+      "GraphQL",
+      "TypeScript",
+      "Go"
+    ],
+    "softSkills": [
+      "Gestão de tempo",
+      "Colaboração",
+      "Criatividade",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AlphaData",
+        "cargo": "Especialista em IA",
+        "inicio": "2020-04-01",
+        "fim": "2023-11-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Designer UX/UI",
+        "inicio": "2021-09-01",
+        "fim": "2023-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "QuantumDev",
+        "cargo": "Analista de Dados",
+        "inicio": "2019-10-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Transformação Digital",
+        "instituicao": "UFRGS",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 45",
+        "link": "https://github.com/user/projeto16",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 2",
+        "link": "https://github.com/user/projeto27",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "HubSpot Certified",
+      "Docker Certified",
+      "Salesforce Certified",
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "IoT",
+      "IA Ética",
+      "Sustentabilidade",
+      "Fintech"
+    ]
+  },
+  {
+    "id": 53,
+    "nome": "Cesar Guimaraes",
+    "foto": "./images/foto53.jpg",
+    "cargo": "Designer de Produto",
+    "resumo": "Expert em análise de dados",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Ciência de Dados",
+    "habilidadesTecnicas": [
+      "Figma",
+      "TensorFlow",
+      "Vue.js",
+      "TypeScript",
+      "Flutter",
+      "SQL"
+    ],
+    "softSkills": [
+      "Colaboração",
+      "Negociação",
+      "Resiliência",
+      "Comunicação",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Desenvolvedor Mobile",
+        "inicio": "2022-07-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "DigitalWave",
+        "cargo": "Especialista em IA",
+        "inicio": "2018-10-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia da Computação",
+        "instituicao": "UnB",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Web 62",
+        "link": "https://github.com/user/projeto17",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 63",
+        "link": "https://github.com/user/projeto86",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 82",
+        "link": "https://github.com/user/projeto74",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified",
+      "Docker Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Educação",
+      "IoT"
+    ]
+  },
+  {
+    "id": 54,
+    "nome": "Debora Amaral",
+    "foto": "./images/foto54.jpg",
+    "cargo": "Gerente de Projetos",
+    "resumo": "Profissional com visão estratégica",
+    "localizacao": "Brasília/DF",
+    "area": "DevOps",
+    "habilidadesTecnicas": [
+      "Java",
+      "JavaScript",
+      "Azure",
+      "C#"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Adaptabilidade",
+      "Liderança",
+      "Mentoria",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "NexusIT",
+        "cargo": "Especialista em Cloud Computing",
+        "inicio": "2018-12-01",
+        "fim": "2024-03-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Gestão de Projetos",
+        "instituicao": "ITA",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 93",
+        "link": "https://github.com/user/projeto98",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Salesforce Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Educação",
+      "Sustentabilidade",
+      "IA Ética",
+      "Robótica"
+    ]
+  },
+  {
+    "id": 55,
+    "nome": "Emerson Viana",
+    "foto": "./images/foto55.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Especialista em transformação digital",
+    "localizacao": "Campinas/SP",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Flutter",
+      "Git",
+      "Elasticsearch",
+      "TypeScript",
+      "Figma",
+      "Docker"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Inteligência emocional",
+      "Proatividade",
+      "Resiliência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Desenvolvedor Mobile",
+        "inicio": "2019-04-01",
+        "fim": "2023-06-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Especialista em IA",
+        "inicio": "2019-10-01",
+        "fim": "2024-12-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Tech Lead",
+        "inicio": "2022-11-01",
+        "fim": "2024-05-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design de Interação",
+        "instituicao": "FGV",
+        "ano": 2021
+      },
+      {
+        "curso": "Engenharia de Dados",
+        "instituicao": "FIAP",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 76",
+        "link": "https://github.com/user/projeto46",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 50",
+        "link": "https://github.com/user/projeto98",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional",
+      "Kubernetes Administrator",
+      "PMP"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Cibersegurança",
+      "Educação"
+    ]
+  },
+  {
+    "id": 56,
+    "nome": "Fabiana Pacheco",
+    "foto": "./images/foto56.jpg",
+    "cargo": "Gerente de Projetos",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Salvador/BA",
+    "area": "Educação",
+    "habilidadesTecnicas": [
+      "TypeScript",
+      "React",
+      "Docker",
+      "Azure",
+      "C#",
+      "Flutter",
+      "Figma",
+      "PostgreSQL"
+    ],
+    "softSkills": [
+      "Inteligência emocional",
+      "Empatia",
+      "Pensamento crítico",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "SmartSolutions",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2021-09-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "Coordenador de Inovação",
+        "inicio": "2022-02-01",
+        "fim": "2024-02-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "USP",
+        "ano": 2021
+      },
+      {
+        "curso": "Ciência da Computação",
+        "instituicao": "ESPM",
+        "ano": 2024
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 34",
+        "link": "https://github.com/user/projeto43",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "HubSpot Certified",
+      "Salesforce Certified",
+      "CompTIA Security+",
+      "Docker Certified"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Alemão",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areasInteresse": [
+      "Robótica",
+      "Cibersegurança"
+    ]
+  },
+  {
+    "id": 57,
+    "nome": "Gustavo Medeiros",
+    "foto": "./images/foto57.jpg",
+    "cargo": "Cientista de Dados",
+    "resumo": "Comprometido com excelência",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Rust",
+      "PostgreSQL",
+      "C#",
+      "Docker",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Gestão de tempo",
+      "Mentoria",
+      "Comunicação",
+      "Negociação",
+      "Colaboração"
+    ],
+    "experiencias": [
+      {
+        "empresa": "NexusIT",
+        "cargo": "Analista de Business Intelligence",
+        "inicio": "2020-10-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design de Interação",
+        "instituicao": "UNICAMP",
+        "ano": 2024
+      },
+      {
+        "curso": "Gestão de TI",
+        "instituicao": "FIAP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 52",
+        "link": "https://github.com/user/projeto45",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 27",
+        "link": "https://github.com/user/projeto92",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Web 31",
+        "link": "https://github.com/user/projeto28",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Kubernetes Administrator",
+      "Certified Scrum Master"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Japonês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Energias Renováveis",
+      "Automação",
+      "Blockchain",
+      "Cibersegurança"
+    ]
+  },
+  {
+    "id": 58,
+    "nome": "Heloisa Braga",
+    "foto": "./images/foto58.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Solucionador de problemas complexos",
+    "localizacao": "Fortaleza/CE",
+    "area": "TI",
+    "habilidadesTecnicas": [
+      "Rust",
+      "Swift",
+      "React",
+      "Java"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Resolução de problemas",
+      "Proatividade",
+      "Criatividade",
+      "Gestão de tempo",
+      "Inteligência emocional"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataVision",
+        "cargo": "DevOps Engineer",
+        "inicio": "2019-09-01",
+        "fim": "2024-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Pós-graduação em DevOps",
+        "instituicao": "UFMG",
+        "ano": 2023
+      },
+      {
+        "curso": "Engenharia de Dados",
+        "instituicao": "UFRGS",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto AI 91",
+        "link": "https://github.com/user/projeto21",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto AI 24",
+        "link": "https://github.com/user/projeto3",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 79",
+        "link": "https://github.com/user/projeto54",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Google Cloud Professional",
+      "CompTIA Security+"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Espanhol",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areasInteresse": [
+      "Fintech",
+      "IA Ética",
+      "Big Data",
+      "Robótica"
+    ]
+  },
+  {
+    "id": 59,
+    "nome": "Ivan Lacerda",
+    "foto": "./images/foto59.jpg",
+    "cargo": "Consultor de TI",
+    "resumo": "Líder em projetos ágeis",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Engenharia",
+    "habilidadesTecnicas": [
+      "Kubernetes",
+      "Adobe XD",
+      "PostgreSQL",
+      "Vue.js",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Inteligência emocional",
+      "Pensamento crítico",
+      "Adaptabilidade",
+      "Resiliência",
+      "Gestão de tempo"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "Designer UX/UI",
+        "inicio": "2021-06-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "WebDynamics",
+        "cargo": "Desenvolvedor Full Stack",
+        "inicio": "2021-12-01",
+        "fim": "2023-11-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Engenheiro de Machine Learning",
+        "inicio": "2020-11-01",
+        "fim": "2023-01-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "IME",
+        "ano": 2024
+      },
+      {
+        "curso": "Mestrado em IA",
+        "instituicao": "ITA",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Cloud 36",
+        "link": "https://github.com/user/projeto99",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Docker Certified",
+      "CompTIA Security+",
+      "AWS Certified Solutions Architect"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Italiano",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Sustentabilidade",
+      "Big Data",
+      "Robótica",
+      "Saúde Digital"
+    ]
+  },
+  {
+    "id": 60,
+    "nome": "Juliana Coelho",
+    "foto": "./images/foto60.jpg",
+    "cargo": "Analista de Business Intelligence",
+    "resumo": "Apaixonado por inovação tecnológica",
+    "localizacao": "São Paulo/SP",
+    "area": "Mobile",
+    "habilidadesTecnicas": [
+      "Figma",
+      "Python",
+      "TypeScript",
+      "Azure",
+      "AWS",
+      "Vue.js",
+      "TensorFlow"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Proatividade",
+      "Mentoria",
+      "Inteligência emocional",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QuantumDev",
+        "cargo": "Coordenador de Inovação",
+        "inicio": "2020-11-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Arquiteto de Soluções",
+        "inicio": "2021-12-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      },
+      {
+        "empresa": "PrimeCode",
+        "cargo": "Designer UX/UI",
+        "inicio": "2022-06-01",
+        "fim": "2024-08-01",
+        "descricao": "Desenvolvimento de soluções inovadoras e liderança de projetos estratégicos."
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "MBA em Transformação Digital",
+        "instituicao": "FIAP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Mobile 50",
+        "link": "https://github.com/user/projeto38",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Cloud 80",
+        "link": "https://github.com/user/projeto13",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      },
+      {
+        "titulo": "Projeto Mobile 49",
+        "link": "https://github.com/user/projeto14",
+        "descricao": "Sistema inovador com foco em escalabilidade e performance."
+      }
+    ],
+    "certificacoes": [
+      "Oracle Certified Professional"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Japonês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Francês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Mandarim",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Alemão",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areasInteresse": [
+      "Big Data",
+      "Educação",
+      "Energias Renováveis"
+    ]
+  }
+]
